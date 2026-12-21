@@ -1,0 +1,3 @@
+# game: lustre, the controls, hit-testing and overlay chrome that slayer's
+# GoGPU front-ends share. the root package has no GPU and no scene in it.
+name lustre

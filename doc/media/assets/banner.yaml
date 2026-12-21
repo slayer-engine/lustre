@@ -1,0 +1,113 @@
+# Lustre hero banner scene — three floating translucent frosted-glass panes
+# with satin bronze corner clips hovering above a dark anodized optical plinth.
+# Render with: slayer draw doc/media/assets/banner.yaml -o doc/media/banner.png
+$schema: https://github.com/janearc/slayer/schemas/ecosystem-v2.json
+scene:
+  name: lustre hero banner
+  seed: 1
+  setting: space
+  light: none
+  film:
+    width: 1280
+    height: 720
+    rays: 16
+    wide: 36
+    exposure: 1
+  cameras:
+    hero:
+      location: {at: [3.2, -3.9, 1.85]}
+      orientation: {look_at: [0, 0, 0.52]}
+  world:
+    unit: 1
+    materials:
+      floor:
+        colour: {srgb_linear: [0.018, 0.022, 0.030]}
+        gloss: 0.35
+        source: eye
+      plinth:
+        colour: {srgb_linear: [0.045, 0.052, 0.068]}
+        gloss: 0.55
+        source: eye
+      glass:
+        colour: {srgb_linear: [0.78, 0.86, 0.94]}
+        clear:
+          through: 0.88
+          index: 1.52
+          gloss: 0.92
+          rank: 0
+          extinction-per-metre: [0.6, 0.35, 0.25]
+        source: eye
+      bronze:
+        colour: {srgb_linear: [0.62, 0.45, 0.28]}
+        gloss: 0.72
+        source: eye
+    boxes:
+      studio-floor:
+        material: floor
+        middle: [0, 0, -0.05]
+        size: [24, 24, 0.1]
+        source: eye
+      optical-plinth:
+        material: plinth
+        middle: [0, 0, 0.06]
+        size: [3.4, 2.0, 0.12]
+        source: eye
+      pane-back:
+        material: glass
+        middle: [0.0, 0.52, 0.72]
+        size: [2.1, 0.035, 1.12]
+        source: eye
+      pane-mid:
+        material: glass
+        middle: [0.08, 0.0, 0.68]
+        size: [2.1, 0.035, 1.12]
+        source: eye
+      pane-front:
+        material: glass
+        middle: [0.16, -0.52, 0.64]
+        size: [2.1, 0.035, 1.12]
+        source: eye
+      clip-f-tl:
+        material: bronze
+        middle: [-0.88, -0.52, 1.18]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+      clip-f-tr:
+        material: bronze
+        middle: [1.20, -0.52, 1.18]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+      clip-f-br:
+        material: bronze
+        middle: [1.20, -0.52, 0.10]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+      clip-m-tl:
+        material: bronze
+        middle: [-0.96, 0.0, 1.22]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+      clip-m-bl:
+        material: bronze
+        middle: [-0.96, 0.0, 0.14]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+      clip-b-tr:
+        material: bronze
+        middle: [1.04, 0.52, 1.26]
+        size: [0.09, 0.06, 0.06]
+        source: eye
+    sky:
+      horizon: {srgb_linear: [0.020, 0.026, 0.042]}
+      zenith: {srgb_linear: [0.005, 0.008, 0.016]}
+      ground: {srgb_linear: [0.008, 0.010, 0.016]}
+      source: eye
+    suns:
+      key:
+        toward: [-4, -3, 6]
+        colour: {srgb_linear: [7.5, 7.2, 6.8]}
+        source: eye
+      rim:
+        toward: [6, 5, 4]
+        colour: {srgb_linear: [1.4, 2.0, 3.0]}
+        source: eye

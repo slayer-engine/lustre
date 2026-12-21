@@ -1,0 +1,14 @@
+fingerprint 2
+commit 050bc6e43292aadc3944df918ff2f3a05b4a65b7
+tree 38221d6641d55099c836cf441e87a6b35de84623
+dirty false
+package . code 183 tests 52 statements 47 covered 42 coverage 89.4 declared 2 packages-passed 1
+package assessadapter code 62 tests 243 statements 24 covered 24 coverage 100.0 declared 11 packages-passed 1
+package overlay code 460 tests 859 statements 134 covered 55 coverage 41.0 declared 37 packages-passed 1
+total code 705 tests 1154 statements 205 covered 121 coverage 59.0 declared 50 packages-passed 3 packages 3
+sha256 65e891be74f0d4c9daef9f8295b6b90f3e4a1c1b586621c84cec270bc0de2dd3
+
+unhashed
+timing . (cached)
+timing assessadapter (cached)
+timing overlay (cached)
